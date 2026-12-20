@@ -1,2 +1,15 @@
-# CS-360
+# CS-360 Hasbrook
 Mobile Architect &amp; Programming
+
+Briefly summarize the requirements and goals of the app you developed. What user needs was this app designed to address?
+The application I developed, WeightLog, was designed to help users track their weight over time and work toward a personal weight goal. The application allows users to create an account, log in, record their weight, and edit or delete previous entries. I wanted to create something simple that users could incorporate into their daily routines without having to navigate through unnecessary features.
+What screens and features were necessary to support user needs and produce a user-centered UI for the app?
+My application included a login screen, a dashboard, a screen for adding weight entries, and notification settings. When designing these screens, I wanted users to be able to figure out how to use the application without needing instructions. I kept the layout consistent, made buttons easy to identify, and avoided overwhelming users with information. I think my design was successful because users could accomplish the main purpose of the application in just a few steps.
+How did you approach the process of coding your app?
+I broke the application down into smaller components and focused on getting each feature to work before moving on to the next. I started with the user interface I developed in Project Two and gradually connected it to the functionality of the application. This made troubleshooting easier because I could narrow down where a problem was occurring. I would like to continue using this approach in future projects rather than trying to develop an entire application at once.
+How did you test to ensure your code was functional?
+I used the Android Studio emulator to test my application from a user's perspective. I tested the login process, added weight entries, edited existing entries, and deleted records. I also spent time troubleshooting the notification functionality and application permissions. Testing helped me identify issues that weren't necessarily obvious when looking at the code. Just because an application compiles without errors doesn't mean everything works the way it should.
+Where did you have to innovate to overcome a challenge?
+One of my biggest challenges was implementing SMS notifications. I spent quite a bit of time troubleshooting permissions and figuring out how the application should behave when a user grants or denies access. This required me to approach the problem differently from how I initially planned. It also helped me understand that mobile applications must account for device restrictions and user privacy rather than assuming every feature will always be available.
+In what specific component of your mobile app were you particularly successful?
+I was particularly happy with the weight-tracking functionality. Being able to add, save, edit, and delete weight entries demonstrated my ability to connect a user interface to persistent data storage. Seeing the different components of my application finally work together was one of the more rewarding parts of this project. I came away from this course with a much better understanding of what goes into developing a functional mobile application and how important it is to consider the user throughout that process.
